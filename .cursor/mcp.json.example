@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "Bright Data": {
+      "command": "npx",
+      "args": ["-y", "@brightdata/mcp"],
+      "env": {
+        "API_TOKEN": "YOUR_BRIGHTDATA_API_KEY",
+        "PRO_MODE": "true",
+        "GROUPS": "ecommerce,advanced_scraping",
+        "POLLING_TIMEOUT": "600"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+---
+description: （可选，仅 Cursor）当用户在 Cursor 中讨论 Bright Data 多平台采集时，提醒先读取仓库中的 SKILL.md。
+globs:
+alwaysApply: false
+---
+
+以下仅在 **使用 Cursor 作为 MCP 宿主** 时起辅助作用；**Skill 正文以仓库根目录 `SKILL.md` 为准**，本规则不能替代该文件。
+
+当对话涉及 **Amazon、eBay、Temu** 商品抓取或多平台数据采集，且用户意图依赖 **Bright Data MCP** 时：
+
+1. 读取 **`SKILL.md`**（若工作区根目录为本仓库则路径为根目录 `SKILL.md`，否则可能是 **`brightdata-claude-kit/SKILL.md`**）；亦可通过 **`@SKILL.md`** 由用户显式附加。
+2. 禁止在未调用 MCP 工具并得到返回前编造价格、评分或库存。
+3. 输出须符合 `SKILL.md` 中的 JSON Schema，并包含 **`raw_tool`**。
